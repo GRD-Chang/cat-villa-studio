@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cat Villa Designer EN"
+  short_description: "Use Socratic questions to uncover needs and output a cat villa design"
+  default_prompt: "Use $cat-villa-designer-en and assume I have no design background. Discover my cat-villa requirements through Socratic questions, then give me a concrete design with a default front-view ASCII sketch."

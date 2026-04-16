@@ -1,0 +1,14 @@
+.DS_Store
+Thumbs.db
+
+*.swp
+*.swo
+*~
+*.tmp
+*.bak
+*.log
+
+*.stl
+
+examples/renders/**/tmp/
+examples/renders/**/output/

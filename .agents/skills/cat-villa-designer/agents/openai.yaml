@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cat Villa Designer"
+  short_description: "通过苏格拉底式提问挖掘模糊需求并输出方案与正视 ASCII 图"
+  default_prompt: "使用 $cat-villa-designer 假设我没有设计经验，通过苏格拉底式提问帮我一步步挖出猫别墅需求，并直接给出具体设计和默认正视 ASCII 示意图。"

@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "skills": {
+    "openscad": {
+      "source": "mitsuhiko/agent-stuff",
+      "sourceType": "github",
+      "computedHash": "12854481b74e734467be4de74ba11d360ca049b5de7c8dab7918c10ae3a20aa0"
+    },
+    "openscad-iterative-modeling": {
+      "source": "fboldo/openscad-mcp-server",
+      "sourceType": "github",
+      "computedHash": "da2f171f32e87e871d34df335a48151fdd3a0cddc0a67336a6c99ec5d866cd78"
+    },
+    "spatial-thinking": {
+      "source": "dylantarre/animation-principles",
+      "sourceType": "github",
+      "computedHash": "4befa382f66849bc1a5060566960e5edc4ab6ff017a8ad91c11a6790c4b4b866"
+    },
+    "threejs-builder": {
+      "source": "chongdashu/cc-skills-nanobananapro",
+      "sourceType": "github",
+      "computedHash": "c090b01ac8b7ad8db67669e68724112b8744b2ee559a073b6a7d2f01741c2490"
+    }
+  }
+}
